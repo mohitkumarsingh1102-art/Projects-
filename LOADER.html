@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loader</title>
+</head>
+<style>
+    .loader {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: larger;
+        font-style: oblique;
+        font-weight: 500;
+        margin: 250px;
+        height: 200px;
+        width: 200px;
+        border-radius: 50%;
+        border: 10px solid palegoldenrod;
+        border-top: 10px solid seagreen;
+        animation-name: spinAnimate;
+        animation-iteration-count: infinite;
+        animation-duration: 3s;
+        animation-delay: 0s;
+        animation-timing-function: steps(6);
+        animation-direction: normal;
+    }
+    @keyframes spinAnimate {
+        from {
+            transform: rotate(0deg);
+            /* margin-left: 20px; */
+        }
+        to {
+            transform: rotate(360deg);
+            /* margin-left: 1200px; */
+        }
+    }
+</style>
+<body>
+    <div class="loader">
+        loading
+    </div>
+</body>
+</html>
